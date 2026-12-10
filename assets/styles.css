@@ -28,12 +28,14 @@ body{
   font-size:17px;
   line-height:1.7;
   letter-spacing:-0.01em;
+  word-break:keep-all;
+  overflow-wrap:break-word;
   -webkit-font-smoothing:antialiased;
   overflow-x:hidden;
 }
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{letter-spacing:-0.03em;line-height:1.25;margin:0}
+h1,h2,h3{letter-spacing:-0.03em;line-height:1.25;margin:0;text-wrap:balance}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 .section{padding:96px 0;scroll-margin-top:88px}
@@ -224,7 +226,7 @@ p{margin:0}
 .event-rows p{color:var(--muted);font-size:16.5px;line-height:1.8}
 
 /* ---------- faq ---------- */
-.faq{max-width:980px}
+.faq{max-width:1180px}
 .faq h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-0.04em;margin-bottom:34px}
 .faq details{border-top:1px solid var(--line)}
 .faq details:last-of-type{border-bottom:1px solid var(--line)}
@@ -239,7 +241,7 @@ p{margin:0}
 }
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq summary:hover{color:var(--blue)}
-.faq details p{color:var(--muted);font-size:16px;line-height:1.9;padding:0 40px 24px 0}
+.faq details p{color:var(--muted);font-size:16px;line-height:1.9;padding:0 40px 24px 0;max-width:860px}
 
 /* ---------- closing ---------- */
 .closing{
@@ -270,9 +272,8 @@ p{margin:0}
 .footer-links{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px 20px}
 .footer-links a{font-size:14px;font-weight:600;color:#3d5a69;text-decoration:none}
 .footer-links a:hover{color:var(--blue-500);text-decoration:underline}
-.biz-info{margin-top:24px;display:flex;flex-wrap:wrap;gap:2px 0;font-size:13.5px;color:#6b818d;line-height:1.9}
-.biz-info span{padding:0 2px}
-.biz-info span+span::before{content:"·";margin:0 9px 0 7px;color:#c3d3dc}
+.biz-info{margin-top:24px;display:flex;flex-wrap:wrap;gap:4px 22px;font-size:13.5px;color:#6b818d;line-height:1.9}
+.biz-info span{padding:0}
 .biz-info a{color:var(--blue-500);text-decoration:none}
 .copyright{margin-top:16px;font-size:12.5px;color:#8b9ca6}
 
@@ -311,7 +312,8 @@ p{margin:0}
 }
 @media (max-width:640px){
   body{font-size:16px}
-  .wrap,.header-inner{padding:0 18px}
+  .wrap,.header-inner{padding-left:18px;padding-right:18px}
+  .hero-inner{padding-top:44px;padding-bottom:56px}
   .brand img{height:28px}
   .brand .brand-service{font-size:12.5px}
   .brand .brand-divider{display:none}
@@ -332,7 +334,7 @@ p{margin:0}
   .closing{padding:72px 18px}
   .closing .actions .btn{width:100%}
   .biz-info{font-size:12.5px}
-  .biz-info span{padding:0 8px}
+  .biz-info span{padding:0}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
