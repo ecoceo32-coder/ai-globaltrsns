@@ -31,3 +31,13 @@ ai.globaltrans.co.kr
 ## 상담 신청 폼
 
 `index.html`의 `#consult` 폼은 `assets/main.js`의 `FS_ENDPOINT` 값으로 전송됩니다. Formspree 폼을 만든 뒤 `https://formspree.io/f/xxxxxxxx` 형태의 주소를 넣으면 AJAX POST로 접수되고, 값이 비어 있으면 같은 내용이 `info@globaltrans.co.kr` 메일로 열립니다. 알림 메일 제목은 `_subject` = `[글로벌번역 AI통역서비스] 상담 신청` 입니다.
+
+## 배포 방식 (중요)
+
+이 저장소는 GitHub App 권한상 `gh`로 Pages를 켜거나 저장소를 만들 수 없어(403), **`gh-pages` 브랜치를 푸시해 Pages를 자동 활성화**했습니다. 현재 Pages 소스 = `gh-pages` 브랜치(legacy). 따라서 수정할 때는 두 브랜치 모두에 푸시합니다.
+
+```bash
+git push origin main && git push origin main:gh-pages
+```
+
+저장소 Settings → Pages 에서 Source 를 `main` 으로 바꾸면 이후 `main` 푸시만으로 배포됩니다.
