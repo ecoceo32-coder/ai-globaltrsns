@@ -473,6 +473,7 @@ p{margin:0}
   }
   .price-table tbody tr td:last-child{border-bottom:0}
   .price-table tbody td::before{content:attr(data-label);font-size:13px;font-weight:600;color:var(--muted)}
-  .price-table tbody td .price-sub{display:block;text-align:right}
+  .price-table tbody td{flex-wrap:wrap}
+  .price-table tbody td .price-sub{flex:0 0 100%;text-align:right;margin-top:2px}
   .footer-policy{font-size:13.5px;gap:8px 14px}
 }
