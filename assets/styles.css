@@ -24,7 +24,7 @@ body{
   margin:0;
   background:var(--bg);
   color:var(--ink);
-  font-family:"Pretendard","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
   font-size:17px;
   line-height:1.7;
   letter-spacing:-0.01em;
