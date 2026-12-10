@@ -11,11 +11,15 @@
 | 파일 | 설명 |
 | --- | --- |
 | `index.html` | 단일 페이지 (히어로·자막 예시 데모·3카드·68개 언어·행사 활용 3종·FAQ 4종·CTA·푸터) |
+| `pricing.html` | 요금 안내 (충전식 이용 시간 요금표·포함 항목·행사 견적) |
+| `terms.html` | 이용약관 (전문 10조) |
+| `refund.html` | 환불 정책 |
+| `privacy.html` | 개인정보처리방침 |
 | `assets/styles.css` | 네이비/딥블루 + 화이트 클린 톤 디자인 |
 | `assets/main.js` | 자막 언어 전환(English/한국어/ไทย), 모바일 메뉴, 스크롤 등장, 상담 신청 폼 전송(Formspree) |
 | `assets/logo.png` | 글로벌번역 로고 |
 | `assets/og-image.png` | SNS 공유 이미지 (1200x630) |
-| `robots.txt`, `sitemap.xml` | 검색엔진 수집용 |
+| `robots.txt`, `sitemap.xml` | 검색엔진 수집용 (4개 정책 페이지 포함) |
 
 ## 커스텀 도메인 연결 시 (ai.globaltrans.co.kr)
 

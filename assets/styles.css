@@ -369,3 +369,110 @@ p{margin:0}
   .reveal{opacity:1;transform:none;transition:none}
   *{transition:none!important}
 }
+
+/* ---------- policy pages (요금 안내·이용약관·환불 정책·개인정보처리방침) ---------- */
+.page-hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 82% -30%,rgba(58,140,180,.4),transparent 64%),
+    linear-gradient(155deg,#072230 0%,#0b3346 55%,#0d3a4f 100%);
+  padding:52px 0 54px;
+}
+.page-hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:repeating-radial-gradient(circle at 88% 10%,transparent 0 52px,rgba(255,255,255,.05) 52px 53px);
+  -webkit-mask-image:linear-gradient(180deg,#000,rgba(0,0,0,.4) 60%,transparent);
+  mask-image:linear-gradient(180deg,#000,rgba(0,0,0,.4) 60%,transparent);
+}
+.page-hero .wrap{position:relative}
+.crumbs{font-size:13.5px;color:#9dc2d4;margin-bottom:18px}
+.crumbs a{color:#cfe4ee;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.crumbs a:hover{color:#fff;border-color:#fff}
+.crumbs span[aria-hidden]{margin:0 8px;color:#7ba0b3}
+.page-hero h1{font-size:clamp(30px,3.7vw,44px);font-weight:800;letter-spacing:-0.045em;line-height:1.2}
+.page-hero .lead{margin-top:16px;color:#cbdee8;font-size:16.5px;line-height:1.85;max-width:660px}
+.page-hero .updated{margin-top:20px;font-size:13.5px;color:#93b4c6}
+
+.policy{max-width:880px;margin:0 auto;padding:60px 24px 84px}
+.policy h2{
+  font-size:21px;font-weight:800;letter-spacing:-0.03em;color:var(--navy);
+  margin:42px 0 14px;padding-top:26px;border-top:1px solid var(--line);
+}
+.policy h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.policy h3{font-size:16.5px;font-weight:800;color:var(--navy);margin:24px 0 8px}
+.policy p{color:#33505f;font-size:16px;line-height:1.9}
+.policy p + p{margin-top:12px}
+.policy ul{margin:14px 0 0;padding-left:20px;color:#33505f;font-size:16px;line-height:1.9}
+.policy ul li + li{margin-top:8px}
+.policy a{color:var(--blue-500);text-decoration:none;border-bottom:1px solid rgba(29,78,216,.28)}
+.policy a:hover{color:#1640b8;border-color:#1640b8}
+.policy .effective{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+
+.price-table{
+  width:100%;border-collapse:collapse;margin-top:26px;margin-bottom:8px;
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:16px;
+}
+.price-table caption{position:absolute;left:-9999px}
+.price-table th,.price-table td{padding:17px 20px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.price-table thead th{background:var(--bg-soft);font-size:13.5px;font-weight:800;color:var(--navy);letter-spacing:.01em}
+.price-table tbody th{font-weight:800;color:var(--navy);width:28%}
+.price-table td{color:#33505f;font-weight:600}
+.price-table tr:last-child th,.price-table tr:last-child td{border-bottom:0}
+.price-sub{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-top:3px}
+
+.policy-box{
+  margin:28px 0 0;padding:24px 26px;border-radius:14px;
+  background:var(--bg-soft);border:1px solid var(--line);
+}
+.policy-box .box-title{font-size:16px;font-weight:800;color:var(--navy);letter-spacing:-0.02em}
+.policy-box p{margin-top:10px;font-size:15px;color:#3d5a69}
+.policy-box ul{margin-top:10px;font-size:15px}
+
+.policy-cta{
+  margin-top:34px;display:flex;align-items:center;justify-content:space-between;
+  gap:18px 24px;flex-wrap:wrap;
+  padding:26px 28px;border-radius:16px;border:1px solid #cbdae3;background:#fff;
+  box-shadow:0 24px 44px -40px rgba(13,58,79,.6);
+}
+.policy-cta .cta-text{font-size:16px;font-weight:700;color:var(--navy);letter-spacing:-0.02em;line-height:1.65}
+.policy-cta .cta-text small{display:block;margin-top:6px;font-size:14px;font-weight:500;color:var(--muted)}
+
+.policy-links{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 18px}
+.policy-links a{font-size:14px;font-weight:700;color:#3d5a69;text-decoration:none;border-bottom:0}
+.policy-links a:hover{color:var(--blue-500);text-decoration:underline}
+.policy-links a[aria-current="page"]{color:var(--blue-500)}
+
+/* footer 정책 링크 */
+.footer-policy{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px}
+.footer-policy a{font-size:14px;font-weight:700;color:#33505f;text-decoration:none}
+.footer-policy a:hover{color:var(--blue-500);text-decoration:underline}
+.footer-policy a[aria-current="page"]{color:var(--blue-500)}
+.footer-policy a.ext{font-weight:600;color:#6b818d}
+
+@media (max-width:640px){
+  .page-hero{padding:38px 0 40px}
+  .policy{padding:40px 18px 64px}
+  .policy h2{font-size:19px;margin-top:34px;padding-top:22px}
+  .policy p,.policy ul{font-size:15.5px;line-height:1.85}
+  .policy-box{padding:20px 18px}
+  .policy-cta{padding:22px 20px}
+  .policy-cta .btn{width:100%}
+  .price-table,.price-table tbody,.price-table tr,.price-table th,.price-table td{display:block;width:100%}
+  .price-table{border:0;border-radius:0;margin-top:20px}
+  .price-table thead{position:absolute;left:-9999px}
+  .price-table tbody tr{
+    border:1px solid var(--line);border-radius:13px;margin-bottom:12px;overflow:hidden;background:#fff;
+  }
+  .price-table tbody th{
+    width:auto;background:var(--bg-soft);border-bottom:1px solid var(--line);
+    padding:13px 18px;font-size:15.5px;
+  }
+  .price-table tbody td{
+    display:flex;align-items:baseline;justify-content:space-between;gap:14px;
+    padding:13px 18px;border-bottom:1px dashed #e4edf2;
+  }
+  .price-table tbody tr td:last-child{border-bottom:0}
+  .price-table tbody td::before{content:attr(data-label);font-size:13px;font-weight:600;color:var(--muted)}
+  .price-table tbody td .price-sub{display:block;text-align:right}
+  .footer-policy{font-size:13.5px;gap:8px 14px}
+}
