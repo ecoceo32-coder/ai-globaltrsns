@@ -14,6 +14,7 @@
 <script>
   var p = new URLSearchParams(location.search);
   var f = document.getElementById('f');
+  f.src = './?v=' + Date.now();
   f.style.width = (p.get('w') || 1440) + 'px';
   f.style.height = (p.get('h') || 945) + 'px';
 </script>
