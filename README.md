@@ -1,0 +1,29 @@
+# 글로벌번역 AI통역서비스
+
+국제행사 실시간 AI 통역 자막 서비스 소개 페이지 (정적 사이트, GitHub Pages).
+
+- 라이브: https://ecoceo32-coder.github.io/ai-globaltrans/
+- 문의: 온라인 견적 https://www.globaltrans.co.kr/quote/form · 카카오톡 1:1 상담 https://pf.kakao.com/_njZeX/chat
+- 운영: 글로벌씨엔에스(글로벌번역) · 대표 정주필 · 02-3445-0599
+
+## 구성
+
+| 파일 | 설명 |
+| --- | --- |
+| `index.html` | 단일 페이지 (히어로·자막 예시 데모·3카드·68개 언어·행사 활용 3종·FAQ 4종·CTA·푸터) |
+| `assets/styles.css` | 네이비/딥블루 + 화이트 클린 톤 디자인 |
+| `assets/main.js` | 자막 언어 전환(English/한국어/ไทย), 모바일 메뉴, 스크롤 등장 |
+| `assets/logo.png` | 글로벌번역 로고 |
+| `assets/og-image.png` | SNS 공유 이미지 (1200x630) |
+| `robots.txt`, `sitemap.xml` | 검색엔진 수집용 |
+
+## 커스텀 도메인 연결 시 (ai.globaltrans.co.kr)
+
+DNS에 `ai` CNAME → `ecoceo32-coder.github.io` 를 추가하고, 저장소 루트에 다음 한 줄로 `CNAME` 파일을 만든 뒤 커밋합니다.
+
+```
+ai.globaltrans.co.kr
+```
+
+이어서 GitHub 저장소 Settings → Pages → Custom domain 에 `ai.globaltrans.co.kr` 을 입력하고 `Enforce HTTPS` 를 켭니다.
+연결 후에는 `index.html` 의 canonical / og:url / og:image, `robots.txt` 의 Sitemap, `sitemap.xml` 의 loc 을 `https://ai.globaltrans.co.kr/` 기준으로 바꿉니다.
