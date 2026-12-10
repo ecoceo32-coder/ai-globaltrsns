@@ -2,7 +2,7 @@
 
 국제행사 실시간 AI 통역 자막 서비스 소개 페이지 (정적 사이트, GitHub Pages).
 
-- 라이브: https://ecoceo32-coder.github.io/ai-globaltrans/
+- 라이브: https://ecoceo32-coder.github.io/ai-globaltrsns/
 - 문의: 온라인 견적 https://www.globaltrans.co.kr/quote/form · 카카오톡 1:1 상담 https://pf.kakao.com/_njZeX/chat
 - 운영: 글로벌씨엔에스(글로벌번역) · 대표 정주필 · 02-3445-0599
 
