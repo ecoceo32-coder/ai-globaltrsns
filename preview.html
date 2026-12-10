@@ -29,6 +29,14 @@
   var p = q.get('p') || 'index.html';
   var f = document.getElementById('f');
   f.width = w; f.height = h; f.src = p;
+  if (q.get('s') === '1') {
+    f.addEventListener('load', function(){
+      try{
+        f.contentDocument.head.insertAdjacentHTML('beforeend',
+          '<style>.reveal{opacity:1!important;transform:none!important}</style>');
+      }catch(e){}
+    });
+  }
   document.getElementById('tag').textContent = w + 'x' + h + ' · ' + p;
   var pages = ['index.html','pricing.html','terms.html','refund.html','privacy.html'];
   document.getElementById('links').innerHTML = pages.map(function(x){
