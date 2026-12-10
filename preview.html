@@ -28,7 +28,7 @@
   var h = parseInt(q.get('h')||'900',10);
   var p = q.get('p') || 'index.html';
   var f = document.getElementById('f');
-  f.width = w; f.height = h; f.src = p;
+  f.width = w; f.height = h; f.src = p + '?t=' + Date.now();
   if (q.get('s') === '1') {
     f.addEventListener('load', function(){
       try{
