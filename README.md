@@ -12,7 +12,7 @@
 | --- | --- |
 | `index.html` | 단일 페이지 (히어로·자막 예시 데모·3카드·68개 언어·행사 활용 3종·FAQ 4종·CTA·푸터) |
 | `assets/styles.css` | 네이비/딥블루 + 화이트 클린 톤 디자인 |
-| `assets/main.js` | 자막 언어 전환(English/한국어/ไทย), 모바일 메뉴, 스크롤 등장 |
+| `assets/main.js` | 자막 언어 전환(English/한국어/ไทย), 모바일 메뉴, 스크롤 등장, 상담 신청 폼 전송(Formspree) |
 | `assets/logo.png` | 글로벌번역 로고 |
 | `assets/og-image.png` | SNS 공유 이미지 (1200x630) |
 | `robots.txt`, `sitemap.xml` | 검색엔진 수집용 |
@@ -27,3 +27,7 @@ ai.globaltrans.co.kr
 
 이어서 GitHub 저장소 Settings → Pages → Custom domain 에 `ai.globaltrans.co.kr` 을 입력하고 `Enforce HTTPS` 를 켭니다.
 연결 후에는 `index.html` 의 canonical / og:url / og:image, `robots.txt` 의 Sitemap, `sitemap.xml` 의 loc 을 `https://ai.globaltrans.co.kr/` 기준으로 바꿉니다.
+
+## 상담 신청 폼
+
+`index.html`의 `#consult` 폼은 `assets/main.js`의 `FS_ENDPOINT` 값으로 전송됩니다. Formspree 폼을 만든 뒤 `https://formspree.io/f/xxxxxxxx` 형태의 주소를 넣으면 AJAX POST로 접수되고, 값이 비어 있으면 같은 내용이 `info@globaltrans.co.kr` 메일로 열립니다. 알림 메일 제목은 `_subject` = `[글로벌번역 AI통역서비스] 상담 신청` 입니다.
