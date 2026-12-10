@@ -4,7 +4,9 @@
 
 - 라이브: https://ecoceo32-coder.github.io/ai-globaltrsns/
 - 문의: 온라인 견적 https://www.globaltrans.co.kr/quote/form · 카카오톡 1:1 상담 https://pf.kakao.com/_njZeX/chat
-- 운영: 글로벌씨엔에스(글로벌번역) · 대표 정주필 · 02-3445-0599
+- 운영: 글로벌씨엔에스(글로벌번역) · 대표 정주필 · info@globaltrans.co.kr
+
+> 사이트에는 전화번호를 표시하지 않습니다(2026-12-10 지시). 문의는 상담 신청 폼과 이메일로 받습니다.
 
 ## 구성
 

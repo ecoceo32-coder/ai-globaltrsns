@@ -154,7 +154,7 @@
       // 폼 ID가 아직 연결되지 않은 경우: 메일 보내기로 내용을 전달
       if (!FS_ENDPOINT) {
         window.location.href = mailtoHref(pairs);
-        setNote('메일 앱이 열리면 내용을 확인하고 보내 주세요. 연결이 어려우면 02-3445-0599로 연락 주세요.', true);
+        setNote('메일 앱이 열리면 내용을 확인하고 보내 주세요. 연결이 어려우면 info@globaltrans.co.kr로 알려 주세요.', true);
         return;
       }
 
@@ -195,7 +195,7 @@
       }).catch(function () {
         if (timer) { window.clearTimeout(timer); }
         setBusy(false);
-        setNote('전송이 확인되지 않았습니다. 다시 한 번 눌러 주세요. 계속 안 되면 02-3445-0599로 연락 주세요.', true);
+        setNote('전송이 확인되지 않았습니다. 다시 한 번 눌러 주세요. 계속 안 되면 info@globaltrans.co.kr로 알려 주세요.', true);
       });
     });
 
