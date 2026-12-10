@@ -277,6 +277,30 @@ p{margin:0}
 .biz-info a{color:var(--blue-500);text-decoration:none}
 .copyright{margin-top:16px;font-size:12.5px;color:#8b9ca6}
 
+/* ---------- consult form ---------- */
+.consult{background:var(--bg-soft);border-top:1px solid var(--line);scroll-margin-top:88px}
+.consult-head{max-width:720px;margin-bottom:38px}
+.consult-head h2{font-size:clamp(26px,3.2vw,38px);font-weight:800;letter-spacing:-0.04em}
+.consult-head .sub{margin-top:16px;color:var(--muted);font-size:16.5px}
+.consult-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:40px;max-width:940px;box-shadow:0 34px 60px -46px rgba(13,58,79,.55)}
+.consult-form{position:relative}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}
+.field{display:flex;flex-direction:column;gap:9px;min-width:0}
+.field label{font-size:14.5px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:8px}
+.req{font-size:11px;font-weight:700;color:#1d4ed8;background:#ebf1fe;border-radius:4px;padding:2px 6px;letter-spacing:0}
+.field input{height:52px;width:100%;border:1px solid #d5e2ea;border-radius:10px;padding:0 15px;font-size:16px;font-family:inherit;color:var(--ink);background:#fff;transition:border-color .18s ease,box-shadow .18s ease}
+.field input::placeholder{color:#9aacb6}
+.field input:focus{outline:0;border-color:var(--blue-500);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.field input:user-invalid{border-color:#dc7b57;background:#fffaf7}
+.field-full{grid-column:1 / -1}
+.hp{position:absolute;left:-9999px;top:0;width:1px;height:1px;overflow:hidden}
+.consult-actions{margin-top:28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.consult-note{font-size:13px;color:#7b8f9c;line-height:1.6}
+.consult-note.is-error{color:#b4471f;font-weight:600}
+.consult-done{text-align:center;padding:28px 10px 18px}
+.consult-done .done-title{font-size:21px;font-weight:800;color:var(--navy);letter-spacing:-0.03em}
+.consult-done .done-text{margin-top:14px;color:var(--muted);font-size:16px;line-height:1.8}
+
 /* ---------- reveal ---------- */
 .reveal{opacity:1}
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
@@ -329,6 +353,10 @@ p{margin:0}
   .demo-note{padding:8px 16px 14px}
   .lang-grid{grid-template-columns:1fr;max-height:340px}
   .lang-buttons button{padding:8px 12px;font-size:13px}
+  .field-grid{grid-template-columns:1fr;gap:18px}
+  .consult-card{padding:26px 20px}
+  .consult-actions{gap:14px}
+  .consult-actions .btn{width:100%}
   .faq details p{padding-right:8px}
   .faq summary{font-size:16.5px;padding-right:30px}
   .closing{padding:72px 18px}
