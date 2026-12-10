@@ -96,8 +96,8 @@
   /* ---- 상담 신청 폼 ---- */
   var consultForm = document.getElementById('consult-form');
   if (consultForm) {
-    // Formspree 폼 ID를 받으면 아래에 'https://formspree.io/f/xxxxxxxx' 형태로 넣습니다.
-    var FS_ENDPOINT = '';
+    // 이 사이트(글로벌번역 AI통역서비스) 전용 Formspree 폼: 계정 ecoceo32+aiglobal@gmail.com / 폼 '글로벌번역 AI통역서비스 상담'
+    var FS_ENDPOINT = 'https://formspree.io/f/xdezapnl';
     var MAIL_TO = 'info@globaltrans.co.kr';
     var noteEl = document.getElementById('consult-note');
     var doneEl = document.getElementById('consult-done');
