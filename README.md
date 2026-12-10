@@ -30,7 +30,7 @@ ai.globaltrans.co.kr
 
 ## 상담 신청 폼
 
-`index.html`의 `#consult` 폼은 `assets/main.js`의 `FS_ENDPOINT` 값으로 전송됩니다. 현재 이 사이트 전용 Formspree 폼(`https://formspree.io/f/xdezapnl`, 폼 이름 '글로벌번역 AI통역서비스 상담', 계정 `ecoceo32+aiglobal@gmail.com`)이 연결되어 AJAX POST로 접수되고, 값이 비어 있으면 같은 내용이 `info@globaltrans.co.kr` 메일로 열립니다. 접수 알림은 `ecoceo32@gmail.com` 으로 옵니다(`+` 별칭 수신). 알림 메일 제목은 `_subject` = `[글로벌번역 AI통역서비스] 상담 신청` 입니다.
+`index.html`의 `#consult` 폼은 `assets/main.js`의 `FS_ENDPOINT` 값으로 전송됩니다. 현재 이 사이트 전용 Formspree 폼(`https://formspree.io/f/xdezapnl`, 폼 이름 '글로벌번역 AI통역서비스 상담')이 연결되어 AJAX POST로 접수되고, 값이 비어 있으면 같은 내용이 `info@globaltrans.co.kr` 메일로 열립니다. 알림 메일 제목은 `_subject` = `[글로벌번역 AI통역서비스] 상담 신청` 입니다. 접수 알림 수신 주소·계정 정보는 공개 문서에 적지 않고 사내에서 관리합니다.
 
 ## 배포 방식 (중요)
 
