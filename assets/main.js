@@ -97,7 +97,8 @@
   var consultForm = document.getElementById('consult-form');
   if (consultForm) {
     // 이 사이트(글로벌번역 AI통역서비스) 전용 Formspree 폼: 계정 ecoceo32+aiglobal@gmail.com / 폼 '글로벌번역 AI통역서비스 상담'
-    var FS_ENDPOINT = 'https://formspree.io/f/xdezapnl';
+    // 접수는 모든 홈페이지 공용 Google Apps Script 웹앱(assets/intake.js)으로 보낸다
+    var FS_ENDPOINT = true;
     var MAIL_TO = 'info@globaltrans.co.kr';
     var noteEl = document.getElementById('consult-note');
     var doneEl = document.getElementById('consult-done');
@@ -165,27 +166,11 @@
       pairs.forEach(function (p) { body.append(p[0], p[1]); });
       body.append('_subject', '[글로벌번역 AI통역서비스] 상담 신청');
 
-      var controller = (typeof AbortController === 'function') ? new AbortController() : null;
-      var timer = controller ? window.setTimeout(function () { controller.abort(); }, 25000) : null;
+      var timer = window.setTimeout(function () { setBusy(false); setNote('전송이 확인되지 않았습니다. 다시 한 번 눌러 주세요. 계속 안 되면 info@globaltrans.co.kr로 알려 주세요.', true); }, 90000);
 
-      fetch(FS_ENDPOINT, {
-        method: 'POST',
-        mode: 'cors',
-        credentials: 'omit',
-        headers: {
-          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-          'Accept': 'application/json'
-        },
-        body: body.toString(),
-        signal: controller ? controller.signal : undefined
-      }).then(function (res) {
-        if (timer) { window.clearTimeout(timer); }
-        return res.text().then(function (text) {
-          var data = null;
-          try { data = JSON.parse(text); } catch (err) { data = null; }
-          if (res.ok && (!data || data.ok === true || String(data.success) === 'true')) { return true; }
-          throw new Error('submit_failed');
-        });
+      Intake.sendForm('aiglobal', '상담 신청', consultForm).then(function (ok) {
+        window.clearTimeout(timer);
+        if (!ok) { throw new Error('submit_failed'); }
       }).then(function () {
         setBusy(false);
         showDone();
@@ -193,7 +178,7 @@
           doneEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
       }).catch(function () {
-        if (timer) { window.clearTimeout(timer); }
+        window.clearTimeout(timer);
         setBusy(false);
         setNote('전송이 확인되지 않았습니다. 다시 한 번 눌러 주세요. 계속 안 되면 info@globaltrans.co.kr로 알려 주세요.', true);
       });
