@@ -3,7 +3,7 @@
 국제행사 실시간 AI 통역 자막 서비스 소개 페이지 (정적 사이트, GitHub Pages).
 
 - 라이브: https://ecoceo32-coder.github.io/ai-globaltrsns/
-- 문의: 온라인 견적 https://www.globaltrans.co.kr/quote/form · 카카오톡 1:1 상담 https://pf.kakao.com/_njZeX/chat
+- 문의: 온라인 견적 https://www.globaltrans.co.kr/quote/form · 상담 신청 https://ecoceo32-coder.github.io/ai-globaltrsns/#consult · 이메일 info@globaltrans.co.kr
 - 운영: 글로벌씨엔에스(글로벌번역) · 대표 정주필 · info@globaltrans.co.kr
 
 > 사이트에는 전화번호를 표시하지 않습니다(2026-12-10 지시). 문의는 상담 신청 폼과 이메일로 받습니다.
@@ -17,7 +17,8 @@
 | `terms.html` | 이용약관 (전문 10조) |
 | `refund.html` | 환불 정책 |
 | `privacy.html` | 개인정보처리방침 |
-| `assets/styles.css` | 네이비/딥블루 + 화이트 클린 톤 디자인 |
+| `assets/theme.css` | 메인 시안 A 디자인 (클린 화이트 · 카드형, index.html 적용) |
+| `assets/styles.css` | 하위 정책 페이지(pricing·terms·refund·privacy) 스타일 |
 | `assets/main.js` | 자막 언어 전환(English/한국어/ไทย), 모바일 메뉴, 스크롤 등장, 상담 신청 폼 전송(Formspree) |
 | `assets/logo.png` | 글로벌번역 로고 |
 | `assets/og-image.png` | SNS 공유 이미지 (1200x630) |

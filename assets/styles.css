@@ -48,8 +48,6 @@ p{margin:0}
 .btn-primary{background:var(--navy);color:#fff}
 .btn-primary:hover{background:var(--navy-900)}
 .btn:not(.btn-primary):hover{background:var(--navy);color:#fff}
-.btn-kakao{background:#fee500;border-color:#fee500;color:#3b1e1e}
-.btn-kakao:hover{background:#f2d900;color:#3b1e1e}
 .btn-ghost-dark{color:#fff;border-color:rgba(255,255,255,.6)}
 .btn-ghost-dark:hover{background:#fff;color:var(--navy)}
 .btn-outline{background:transparent}
