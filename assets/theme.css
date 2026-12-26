@@ -31,9 +31,11 @@ p{margin:0}
   box-shadow:0 1px 0 rgba(15,39,68,.02)}
 .header-inner{max-width:var(--max);margin:0 auto;padding:0 28px;height:72px;display:flex;align-items:center;gap:28px}
 .brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;flex:0 0 auto}
-.brand img{height:32px;width:auto}
-.brand .brand-divider{width:1px;height:20px;background:var(--line-strong)}
-.brand .brand-service{font-size:14px;font-weight:700;color:var(--navy);white-space:nowrap;letter-spacing:-0.01em}
+.brand .brand-cns{height:38px;width:auto;flex:0 0 auto}
+.brand .brand-divider{width:1px;height:22px;background:var(--line-strong);flex:0 0 auto}
+.brand .brand-divider-sub{height:15px;background:rgba(15,39,68,.18)}
+.brand .brand-name{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-0.03em;line-height:1;white-space:nowrap}
+.brand .brand-service{font-size:13.5px;font-weight:700;color:var(--blue);white-space:nowrap;letter-spacing:-0.01em;line-height:1}
 .nav{margin-left:auto;display:flex;align-items:center;gap:28px}
 .nav a{font-size:15px;font-weight:600;color:var(--text-2);text-decoration:none;padding:8px 0;transition:color .15s ease}
 .nav a:hover{color:var(--blue)}
@@ -218,7 +220,9 @@ p{margin:0}
 /* ── footer: soft light band ────────────────────────────────── */
 .site-footer{background:#fff;border-top:1px solid var(--line);padding:52px 0 44px}
 .footer-top{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;padding-bottom:26px;border-bottom:1px solid var(--line)}
-.footer-top .brand img{height:30px}
+.footer-top .brand .brand-cns{height:34px}
+.footer-top .brand .brand-name{font-size:16px}
+.footer-top .brand .brand-service{font-size:13px}
 .footer-links{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px 22px}
 .footer-links a{font-size:14px;font-weight:650;color:var(--text-2);text-decoration:none}
 .footer-links a:hover{color:var(--blue)}
@@ -266,8 +270,10 @@ p{margin:0}
   body{font-size:16px}
   .wrap,.header-inner{padding-left:20px;padding-right:20px}
   .hero-inner{padding-top:40px;padding-bottom:52px}
-  .brand img{height:27px}
-  .brand .brand-service{font-size:12.5px}
+  .brand{gap:9px}
+  .brand .brand-cns{height:30px}
+  .brand .brand-name{font-size:15px}
+  .brand .brand-service{font-size:12px}
   .brand .brand-divider{display:none}
   .hero h1{font-size:clamp(34px,9.6vw,44px)}
   .hero .lead{font-size:16.5px}

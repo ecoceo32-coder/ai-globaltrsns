@@ -20,7 +20,8 @@
 | `assets/theme.css` | 메인 시안 A 디자인 (클린 화이트 · 카드형, index.html 적용) |
 | `assets/styles.css` | 하위 정책 페이지(pricing·terms·refund·privacy) 스타일 |
 | `assets/main.js` | 자막 언어 전환(English/한국어/ไทย), 모바일 메뉴, 스크롤 등장, 상담 신청 폼 전송(Formspree) |
-| `assets/logo.png` | 글로벌번역 로고 |
+| `assets/logo.png` | Global CNS | 글로벌번역 | AI통역서비스 잠금 로고 (JSON-LD·공유용) |
+| `assets/cns_badge_light.png` | Global CNS 심볼 (헤더·푸터 로고용, `downloads/globalcns_final_ci/cns_master_badge_transparent.png`에서 크롭) |
 | `assets/og-image.png` | SNS 공유 이미지 (1200x630) |
 | `robots.txt`, `sitemap.xml` | 검색엔진 수집용 (4개 정책 페이지 포함) |
 
